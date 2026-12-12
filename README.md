@@ -10,29 +10,52 @@ O objetivo deste projeto é desenvolver um bot capaz de identificar alimentos at
 
 O bot possui três categorias principais:
 
+🍬 Categorias de Classificação
+
 🍰 Doces: Bolos, chocolates, doces, sobremesas, sorvetes e outros alimentos doces.
+
 🍕 Salgados: Pizzas, hambúrgueres, salgadinhos, coxinhas, pastéis e outros alimentos salgados.
+
 🍎 Frutas: Maçãs, bananas, uvas, morangos, laranjas e outras frutas.
+
 ⚙️ Funcionalidades
+
 📷 Recebimento de imagens enviadas pelos usuários.
+
 🧠 Análise e reconhecimento de imagens utilizando inteligência artificial.
+
 🏷️ Classificação automática dos alimentos.
+
 💬 Resposta diretamente no chat do Discord.
-⚡ Classificação rápida e simples.
+
+
 🚀 Como Funciona?
 O usuário envia uma imagem no servidor do Discord.
 O bot identifica que uma imagem foi enviada.
 A imagem é processada por um modelo de inteligência artificial.
 O modelo analisa o alimento presente na imagem.
 O bot retorna a classificação correspondente:
+
 🍬 Doces
+
 🧂 Salgados
+
 🍎 Frutas
+
 🛠️ Tecnologias Utilizadas
-Python – Linguagem de programação.
-Discord.py – Biblioteca para integração com o Discord.
-Inteligência Artificial – Reconhecimento e classificação de imagens.
+Python: Linguagem de programação utilizada no desenvolvimento.
+Discord.py: Biblioteca para integração com o Discord.
+Inteligência Artificial: Responsável pelo reconhecimento e classificação das imagens.
+
 📂 Estrutura do Projeto
+text
+discord-image-classifier/
+│
+├── bot.py
+├── classifier.py
+├── requirements.txt
+├── .env
+└── README.md
 text
 discord-image-classifier/
 │
@@ -78,6 +101,6 @@ Este projeto tem como objetivo explorar conceitos de inteligência artificial, v
 
 👨‍💻 Autor
 
-Desenvolvido por Vinícius.
+Desenvolvido por Vinicius.
 
 ⭐ Se você gostou do projeto, deixe uma estrela no repositório!
